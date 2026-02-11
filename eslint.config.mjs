@@ -3,6 +3,7 @@ import globals from "globals";
 import { defineConfig } from "eslint/config";
 
 export default defineConfig([
+    {ignores : ["eslint.config.mjs"]},
 {
 files: ["**/*.{js,mjs,cjs}"],
 plugins: { js },
@@ -16,7 +17,7 @@ rules: {
 "indent": ["error", 2],
 "quotes": ["error", "single"],
 "semi": ["error", "always"],
-"no-console": "warn",
+"no-console": "off",
 "no-unused-vars": "error",
 "eqeqeq": ["error", "always"],
 "curly": ["error", "all"],

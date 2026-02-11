@@ -1,0 +1,1 @@
+Error Parsing error : 'import' and 'export' may appear only with 'sourcetype: module' --> modification dans le fichier de eslint.config avec l'ajout {ignores : ["eslint.config.mjs"]} pour ne pas en prendre compte. + "no-console": "off" pour ne plus avoir les erreurs le console.log etc.. 
